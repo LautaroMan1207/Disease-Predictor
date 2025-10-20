@@ -1,0 +1,22 @@
+<!-- templates/result.html -->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Prediction Result</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Prediction Result</h1>
+    {% if error %}
+      <p class="error">Error: {{ error }}</p>
+      <a href="/">← Back</a>
+    {% else %}
+      <p class="result">{{ result }}</p>
+      <p>Estimated probability (class 1): {{ probability }}</p>
+      <a href="/">← Try another</a>
+    {% endif %}
+  </div>
+</body>
+</html>

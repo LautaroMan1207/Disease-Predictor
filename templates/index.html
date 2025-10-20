@@ -1,0 +1,36 @@
+<!-- templates/index.html -->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Disease Predictor</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Disease Predictor — Demo</h1>
+    <p class="warning">This is a demo model for educational purposes only. Not for clinical use.</p>
+    <form action="/predict" method="POST">
+      <div class="grid">
+        <label>Age:<input type="number" name="age" step="1" min="0" required></label>
+        <label>Sex (1=Male, 0=Female):<input type="number" name="sex" min="0" max="1" step="1" required></label>
+        <label>Chest Pain Type (0–3):<input type="number" name="cp" min="0" max="3" step="1" required></label>
+        <label>Resting BP (trestbps):<input type="number" name="trestbps" step="1" required></label>
+        <label>Cholesterol:<input type="number" name="chol" step="1" required></label>
+        <label>Fasting Blood Sugar >120 (fbs) (1/0):<input type="number" name="fbs" min="0" max="1" step="1" required></label>
+        <label>Rest ECG (0–2):<input type="number" name="restecg" min="0" max="2" step="1" required></label>
+        <label>Max Heart Rate (thalach):<input type="number" name="thalach" step="1" required></label>
+        <label>Exercise induced angina (exang) (1/0):<input type="number" name="exang" min="0" max="1" step="1" required></label>
+        <label>Oldpeak (float):<input type="text" name="oldpeak" required></label>
+        <label>Slope (0–2):<input type="number" name="slope" min="0" max="2" step="1" required></label>
+        <label>CA (0–4):<input type="number" name="ca" min="0" max="4" step="1" required></label>
+        <label>Thal (0–3):<input type="number" name="thal" min="0" max="3" step="1" required></label>
+      </div>
+
+      <div class="actions">
+        <button type="submit">Predict</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
